@@ -128,7 +128,7 @@
           "type": "_image-banner",
           "settings": {
             "image": "shopify://shop_images/Ap_Sale_For_Web.png",
-            "mobile_image": "shopify://shop_images/Home_Page_Mobile_Banner_after_Zipped_Mid.jpg",
+            "mobile_image": "shopify://shop_images/Ap_Sale_for_Mobile.png",
             "height": "medium",
             "mobile_height": "large",
             "stack": "none",
