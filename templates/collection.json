@@ -137,7 +137,10 @@
         "padding_bottom": "0px",
         "show_top_border": false,
         "show_bottom_border": false
-      }
+      },
+      "custom_css": [
+        "@media (min-width: 48em) {* {display: none !important; }}"
+      ]
     },
     "image_banner_BhgFyb": {
       "type": "image-banner",
