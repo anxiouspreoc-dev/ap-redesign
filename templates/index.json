@@ -127,7 +127,7 @@
         "image_banner_w36JiD": {
           "type": "_image-banner",
           "settings": {
-            "image": "shopify://shop_images/xmas26-home-hero-desktop-1920x1010.jpg",
+            "image": "shopify://shop_images/Retro-Futurist_AP_Sofa_Campaign.png",
             "mobile_image": "shopify://shop_images/xmas26-home-hero-mobile-1080x1552.jpg",
             "height": "medium",
             "mobile_height": "large",
@@ -1286,8 +1286,8 @@
       ],
       "name": "t:newsletter",
       "settings": {
-        "image": "shopify://shop_images/New_arrivals_image_a417cc94-3805-476e-987a-043183d8ed7f.png",
-        "mobile_image": "shopify://shop_images/New_arrivals_image_650f37ba-0430-4252-b003-a34fdf40e994.png",
+        "image": "shopify://shop_images/Pop-Art_Pink_Tote_Portrait.png",
+        "mobile_image": "shopify://shop_images/Pop-Art_Pink_Tote_Portrait.png",
         "height": "adapt",
         "mobile_height": "adapt",
         "stack": "mobile",
