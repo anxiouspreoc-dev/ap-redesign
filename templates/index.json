@@ -136,7 +136,7 @@
             "media_content_padding": "var(--space-l)",
             "text_color": "",
             "container_width": "xxs",
-            "horizontal_alignment": "center",
+            "horizontal_alignment": "left",
             "vertical_alignment": "bottom",
             "enable_banner_click": false,
             "enhance_text_readability": true,
@@ -230,7 +230,10 @@
         "show_top_border": false,
         "show_bottom_border": false,
         "show_borders": false
-      }
+      },
+      "custom_css": [
+        "@media (max-width: 47.99em) {.media-banner__content-inner {max-inline-size: 46%;}}"
+      ]
     },
     "split_card_T6LRfK": {
       "type": "split-card",
