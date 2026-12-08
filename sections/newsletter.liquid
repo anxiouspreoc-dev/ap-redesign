@@ -14,6 +14,14 @@
       inline-size: 50%;
       block-size: auto;
       flex-shrink: 0;
+      display: flex;
+    }
+    /* Let the photo set the row height so the bottom is never cropped */
+    #shopify-section-{{ section.id }} .media-wrapper .media {
+      position: static;
+      inline-size: 100%;
+      block-size: auto;
+      min-block-size: 100%;
     }
     #shopify-section-{{ section.id }} .media-banner__inner .media-banner__content {
       inline-size: 50%;
