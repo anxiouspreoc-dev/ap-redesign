@@ -218,6 +218,9 @@
       "block_order": [
         "image_banner_w36JiD"
       ],
+      "custom_css": [
+        "@media (max-width: 47.99em) {.media-banner__content-inner {max-inline-size: 46%; }}"
+      ],
       "name": "Split card 2nd (for switching)",
       "settings": {
         "container_type": "max",
@@ -230,10 +233,7 @@
         "show_top_border": false,
         "show_bottom_border": false,
         "show_borders": false
-      },
-      "custom_css": [
-        "@media (max-width: 47.99em) {.media-banner__content-inner {max-inline-size: 46%;}}"
-      ]
+      }
     },
     "split_card_T6LRfK": {
       "type": "split-card",
@@ -1004,7 +1004,7 @@
         "video_reels_video_yAiGxt": {
           "type": "_video-reels-video",
           "settings": {
-            "video": "shopify://files/videos/Compressed_SnapInsta.to_AQONd2SvNstkDXfUCxzKU-nJy1MpuRJ1eZLOUq11GsX-o5OfGUePVjGXx2ETbbShCp5dec9rOFnsSF_xuy9XseyC0xv4savr9ZiZGMQ_40bfa86f-934d-4dc3-9742-fb2c2a8be8ae.mp4",
+            "video": "shopify://files/videos/SnapInsta.to_AQNXIT_ZarP3XR-aLhjEQdC4SLn-IWwQ0nIxeNDUhlABSq3r3wykQkuPnnOdlv1KexGDX3Zo424_4-re3hhYg6q9VUGLZfwzOIquUto.mp4",
             "creator_name": "",
             "creator_link": "",
             "video_ratio": "9 / 16",
@@ -1017,7 +1017,7 @@
               "type": "mini-product",
               "static": true,
               "settings": {
-                "product": "the-oversized-tote-bag-silver-metallic",
+                "product": "the-mid-tote-bag-silver-metallic",
                 "style": "card",
                 "color_scheme": "scheme-8b844f31-27d7-4868-ad52-4fa16480d051"
               },
@@ -1157,7 +1157,7 @@
           "type": "_video-reels-video",
           "name": "t:video",
           "settings": {
-            "video": "shopify://files/videos/gold mid unboxing (1).mp4",
+            "video": "shopify://files/videos/SnapInsta.to_AQNzRDzQ8TK0xrkBfAEz6F9BGf7MxIRQgPuTHD5iiAsqI62rRmrIJWxyY5w1IP7NlvhkgWfYQw0cLOZODSHAGJP2Rn0N73W92vedG9U.mp4",
             "creator_name": "",
             "creator_link": "",
             "video_ratio": "9 / 16",
