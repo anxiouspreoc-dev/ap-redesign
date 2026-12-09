@@ -342,6 +342,47 @@
             "txt"
           ]
         },
+        "heading_group_bRYaca": {
+          "type": "heading-group",
+          "settings": {
+            "anchor_id": "",
+            "page_title": false
+          },
+          "blocks": {
+            "heading_GL4m7Y": {
+              "type": "_heading",
+              "settings": {
+                "heading": "Christmas&nbsp;Shipping Deadlines",
+                "heading_size": "h4"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_GL4m7Y"
+          ]
+        },
+        "collapsible_RfDfcM": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "What are the last order dates for Christmas delivery?",
+            "font_style": "heading h6",
+            "open_by_default": false
+          },
+          "blocks": {
+            "text_eBGUEP": {
+              "type": "text",
+              "settings": {
+                "text": "<p>To help ensure your order arrives in time for Christmas, please take note of our last dispatch dates for guaranteed Christmas delivery:</p><ul><li>International orders: Friday, 11 December 2026</li><li>Irish orders: Thursday, 17 December 2026</li></ul><p>Orders placed after these dates may still arrive in time for Christmas, but delivery cannot be guaranteed. We recommend placing your order as early as possible to avoid disappointment.</p>",
+                "font_style": "body"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_eBGUEP"
+          ]
+        },
         "cat-5-pre-orders": {
           "type": "heading-group",
           "settings": {
@@ -465,47 +506,6 @@
           },
           "block_order": [
             "txt"
-          ]
-        },
-        "heading_group_bRYaca": {
-          "type": "heading-group",
-          "settings": {
-            "anchor_id": "",
-            "page_title": false
-          },
-          "blocks": {
-            "heading_GL4m7Y": {
-              "type": "_heading",
-              "settings": {
-                "heading": "Christmas&nbsp;Shipping Deadlines",
-                "heading_size": "h4"
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "heading_GL4m7Y"
-          ]
-        },
-        "collapsible_RfDfcM": {
-          "type": "collapsible",
-          "settings": {
-            "heading": "What are the last order dates for Christmas delivery?",
-            "font_style": "heading h6",
-            "open_by_default": false
-          },
-          "blocks": {
-            "text_eBGUEP": {
-              "type": "text",
-              "settings": {
-                "text": "<p>To help ensure your order arrives in time for Christmas, please take note of our last dispatch dates for guaranteed Christmas delivery:</p><ul><li>International orders: Friday, 11 December 2026</li><li>Irish orders: Thursday, 17 December 2026</li></ul><p>Orders placed after these dates may still arrive in time for Christmas, but delivery cannot be guaranteed. We recommend placing your order as early as possible to avoid disappointment.</p>",
-                "font_style": "body"
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_eBGUEP"
           ]
         },
         "heading_group_mcxntw": {
@@ -1532,14 +1532,14 @@
         "c0-q7",
         "collapsible_gpBUYt",
         "c2-q10",
+        "heading_group_bRYaca",
+        "collapsible_RfDfcM",
         "cat-5-pre-orders",
         "collapsible_3yEy9V",
         "collapsible_xkLzUz",
         "c5-q1",
         "c5-q2",
         "c5-q3",
-        "heading_group_bRYaca",
-        "collapsible_RfDfcM",
         "heading_group_mcxntw",
         "collapsible_qzE8Qc",
         "collapsible_LTW6QD",
