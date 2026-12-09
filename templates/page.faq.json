@@ -477,7 +477,7 @@
             "heading_GL4m7Y": {
               "type": "_heading",
               "settings": {
-                "heading": "Sales and Promotions",
+                "heading": "Christmas&nbsp;Shipping Deadlines",
                 "heading_size": "h4"
               },
               "blocks": {}
@@ -490,12 +490,53 @@
         "collapsible_RfDfcM": {
           "type": "collapsible",
           "settings": {
-            "heading": "When are sales announced?",
+            "heading": "What are the last order dates for Christmas delivery?",
             "font_style": "heading h6",
             "open_by_default": false
           },
           "blocks": {
             "text_eBGUEP": {
+              "type": "text",
+              "settings": {
+                "text": "<p>To help ensure your order arrives in time for Christmas, please take note of our last dispatch dates for guaranteed Christmas delivery:</p><ul><li>International orders: Friday, 11 December 2026</li><li>Irish orders: Thursday, 17 December 2026</li></ul><p>Orders placed after these dates may still arrive in time for Christmas, but delivery cannot be guaranteed. We recommend placing your order as early as possible to avoid disappointment.</p>",
+                "font_style": "body"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_eBGUEP"
+          ]
+        },
+        "heading_group_mcxntw": {
+          "type": "heading-group",
+          "settings": {
+            "anchor_id": "",
+            "page_title": false
+          },
+          "blocks": {
+            "heading_6zhPzc": {
+              "type": "_heading",
+              "settings": {
+                "heading": "Sales and Promotions",
+                "heading_size": "h4"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_6zhPzc"
+          ]
+        },
+        "collapsible_qzE8Qc": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "When are sales announced?",
+            "font_style": "heading h6",
+            "open_by_default": false
+          },
+          "blocks": {
+            "text_3GWJHz": {
               "type": "text",
               "settings": {
                 "text": "<p>Our sales and promotions may be introduced at different times throughout the year. We recommend subscribing to our newsletter and following our official social media channels to stay up to date with the latest offers and announcements.</p>",
@@ -505,7 +546,28 @@
             }
           },
           "block_order": [
-            "text_eBGUEP"
+            "text_3GWJHz"
+          ]
+        },
+        "collapsible_LTW6QD": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "Can I use a discount code on sale items?",
+            "font_style": "heading h6",
+            "open_by_default": false
+          },
+          "blocks": {
+            "text_eApTey": {
+              "type": "text",
+              "settings": {
+                "text": "<p>No, discount codes cannot be applied to sale items as our system does not allow them to be combined with existing sale prices.</p>",
+                "font_style": "body"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_eApTey"
           ]
         },
         "collapsible_mzhDwU": {
@@ -529,26 +591,13 @@
             "text_YbMXmN"
           ]
         },
-        "collapsible_LTW6QD": {
-          "type": "collapsible",
+        "heading_group_Lq4xCX": {
+          "type": "heading-group",
           "settings": {
-            "heading": "Can I use a discount code on sale items?",
-            "font_style": "heading h6",
-            "open_by_default": false
+            "anchor_id": "",
+            "page_title": false
           },
-          "blocks": {
-            "text_eApTey": {
-              "type": "text",
-              "settings": {
-                "text": "<p>No, discount codes cannot be applied to sale items as our system does not allow them to be combined with existing sale prices.</p>",
-                "font_style": "body"
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_eApTey"
-          ]
+          "blocks": {}
         },
         "cat-1-products-materials": {
           "type": "heading-group",
@@ -1491,8 +1540,11 @@
         "c5-q3",
         "heading_group_bRYaca",
         "collapsible_RfDfcM",
-        "collapsible_mzhDwU",
+        "heading_group_mcxntw",
+        "collapsible_qzE8Qc",
         "collapsible_LTW6QD",
+        "collapsible_mzhDwU",
+        "heading_group_Lq4xCX",
         "cat-1-products-materials",
         "c1-q0",
         "c1-q1",
