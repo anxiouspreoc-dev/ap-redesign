@@ -414,7 +414,7 @@
             "text_YcAcUT": {
               "type": "text",
               "settings": {
-                "text": "<p>Shopping early for Christmas? Eligible items ordered directly from Anxious Preoccupied between 1st December to 24th December 2026 can be returned until <strong>6 January 2027</strong>, subject to our usual returns conditions.<br/><br/>To start a return, please have your original order number and the email address used to place the order.</p>",
+                "text": "<p>Shopping early for Christmas? Eligible items ordered directly from Anxious Preoccupied between 1st December to 24th December 2026 can be returned until 6 January 2027, subject to our usual returns conditions.<br/><br/>To start a return, please have your original order number and the email address used to place the order.<br/><br/>Refund for the returned item/s will be processed to the original payment method once the return has been received and approved.<br/></p>",
                 "font_style": "body"
               },
               "blocks": {}
