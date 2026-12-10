@@ -383,6 +383,47 @@
             "text_eBGUEP"
           ]
         },
+        "heading_group_yiKMFB": {
+          "type": "heading-group",
+          "settings": {
+            "anchor_id": "",
+            "page_title": false
+          },
+          "blocks": {
+            "heading_b67nYX": {
+              "type": "_heading",
+              "settings": {
+                "heading": "Christmas Return Policy",
+                "heading_size": "h4"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_b67nYX"
+          ]
+        },
+        "collapsible_PhVmLC": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "Extended Christmas returns",
+            "font_style": "heading h6",
+            "open_by_default": false
+          },
+          "blocks": {
+            "text_YcAcUT": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Shopping early for Christmas? Eligible items ordered directly from Anxious Preoccupied between 1st December to 24th December 2026 can be returned until <strong>6 January 2027</strong>, subject to our usual returns conditions.<br/><br/>To start a return, please have your original order number and the email address used to place the order.</p>",
+                "font_style": "body"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_YcAcUT"
+          ]
+        },
         "cat-5-pre-orders": {
           "type": "heading-group",
           "settings": {
@@ -1534,6 +1575,8 @@
         "c2-q10",
         "heading_group_bRYaca",
         "collapsible_RfDfcM",
+        "heading_group_yiKMFB",
+        "collapsible_PhVmLC",
         "cat-5-pre-orders",
         "collapsible_3yEy9V",
         "collapsible_xkLzUz",
