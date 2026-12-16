@@ -1,6 +1,6 @@
 {% assign product = section.settings.product %}
 {%- comment -%} Gift card: where the euro card isn't sold (UK), use the GBP card {%- endcomment -%}
-{%- if product == blank and template.suffix == 'christmas-gift-guide' -%}
+{%- if template.suffix == 'christmas-gift-guide' and product.handle == 'the-digital-gift-card' and localization.country.iso_code == 'GB' or product == blank and template.suffix == 'christmas-gift-guide' -%}
   {%- assign product = all_products['the-digital-gift-card-gbp'] -%}
 {%- endif -%}
 {% capture content %}

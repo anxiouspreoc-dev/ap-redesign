@@ -1,6 +1,6 @@
 {%- liquid
   assign upsell_product = block.settings.product
-  if upsell_product == blank
+  if upsell_product == blank or localization.country.iso_code == 'GB'
     assign upsell_product = all_products['the-digital-gift-card-gbp']
   endif
 -%}
