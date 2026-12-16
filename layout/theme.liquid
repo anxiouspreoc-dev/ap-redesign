@@ -9,6 +9,11 @@
 <!doctype html>
 <html lang="{{ request.locale.iso_code }}" class="" style="--transparent-header-height: 0px; --announcement-bar-height: 0px; --header-height: 4rem; overflow-x: hidden !important;"  {% if rtl %}dir="rtl"{% endif %}>
   <head>
+    {%- comment -%} GBP gift card is UK only: other countries go to the euro gift card {%- endcomment -%}
+    {%- if request.page_type == 'product' and product.handle == 'the-digital-gift-card-gbp' and localization.country.iso_code != 'GB' -%}
+      <script>window.location.replace('/products/the-digital-gift-card');</script>
+      <meta http-equiv="refresh" content="0; url=/products/the-digital-gift-card">
+    {%- endif -%}
     {%- comment -%} Euro gift card link in a market that only sells the GBP card: send to the GBP card {%- endcomment -%}
     {%- if request.page_type == '404' and request.path contains '/products/the-digital-gift-card' and request.path != '/products/the-digital-gift-card-gbp' -%}
       {%- assign gbp_gift_card = all_products['the-digital-gift-card-gbp'] -%}

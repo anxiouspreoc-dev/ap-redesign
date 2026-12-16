@@ -26,6 +26,12 @@
         endunless
       endunless
     endif
+    comment
+      GBP gift card is for UK visitors only; everyone else sees the euro card
+    endcomment
+    if product.handle == 'the-digital-gift-card-gbp' and localization.country.iso_code != 'GB'
+      assign preorder_hidden = true
+    endif
   -%}
   {%- unless preorder_hidden -%}
   {%- capture product_badges -%}
