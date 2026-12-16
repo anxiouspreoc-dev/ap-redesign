@@ -9,6 +9,14 @@
 <!doctype html>
 <html lang="{{ request.locale.iso_code }}" class="" style="--transparent-header-height: 0px; --announcement-bar-height: 0px; --header-height: 4rem; overflow-x: hidden !important;"  {% if rtl %}dir="rtl"{% endif %}>
   <head>
+    {%- comment -%} Euro gift card link in a market that only sells the GBP card: send to the GBP card {%- endcomment -%}
+    {%- if request.page_type == '404' and request.path contains '/products/the-digital-gift-card' and request.path != '/products/the-digital-gift-card-gbp' -%}
+      {%- assign gbp_gift_card = all_products['the-digital-gift-card-gbp'] -%}
+      {%- if gbp_gift_card != blank and gbp_gift_card.available -%}
+        <script>window.location.replace({{ gbp_gift_card.url | json }});</script>
+        <meta http-equiv="refresh" content="0; url={{ gbp_gift_card.url }}">
+      {%- endif -%}
+    {%- endif -%}
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1">

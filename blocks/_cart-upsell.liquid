@@ -1,12 +1,18 @@
-{%- assign product_match = cart.items | where: 'product_id', block.settings.product.id -%}
-{%- if product_match.size == 0 -%}
+{%- liquid
+  assign upsell_product = block.settings.product
+  if upsell_product == blank
+    assign upsell_product = all_products['the-digital-gift-card-gbp']
+  endif
+-%}
+{%- assign product_match = cart.items | where: 'product_id', upsell_product.id -%}
+{%- if upsell_product != blank and product_match.size == 0 -%}
   <h4>You May Also Like</h4>
   <div class="flex justify-{{ section.settings.horizontal_alignment }}" {{  block.shopify_attributes }}>
     {%- case block.settings.style -%}
       {%- when 'card' -%}
-        {% render 'mini-product-card', scoped_settings: block.settings, override_settings: section.settings %}
+        {% render 'mini-product-card', scoped_settings: block.settings, override_settings: section.settings, card_product: upsell_product %}
       {%- when 'list' -%}
-        {% render 'mini-product-list', scoped_settings: block.settings, override_settings: section.settings %}
+        {% render 'mini-product-list', scoped_settings: block.settings, override_settings: section.settings, card_product: upsell_product %}
     {%- endcase -%}
   </div>
 {%- endif -%}
