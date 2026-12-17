@@ -200,7 +200,11 @@
           ]
         }
       },
-      "custom_css": [],
+      "custom_css": [
+        "klarna-placement::part(osm-container) {background: transparent; border: none; border-top: 1px solid #E5E5E5; border-radius: 0; padding: 14px 0; text-align: left;}",
+        "klarna-placement::part(osm-message),klarna-placement::part(osm-cta) {font-family: 'Instrument Sans', sans-serif; font-size: 13px; color: #141414;}",
+        "klarna-placement::part(osm-cta) {font-weight: 500; text-decoration: underline; text-underline-offset: 2px;}"
+      ],
       "settings": {
         "media_style": "thumbnails",
         "mobile_max_width": "100%",
