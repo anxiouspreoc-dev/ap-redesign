@@ -202,7 +202,7 @@
       },
       "custom_css": [
         "klarna-placement::part(osm-badge) {height: 20px; width: auto;}",
-        "klarna-placement::part(osm-container) {background: #F1EBE3; border: none; border-radius: 10px; padding: 12px 16px; text-align: left;}"
+        "klarna-placement::part(osm-container) {background: #E9DBF6; border: none; border-radius: 10px; padding: 12px 16px; text-align: left;}"
       ],
       "settings": {
         "media_style": "thumbnails",
