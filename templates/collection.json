@@ -244,6 +244,9 @@
     },
     "main": {
       "type": "main-collection",
+      "custom_css": [
+        ".gw-add-to-wishlist-product-card-placeholder * {background: transparent !important; box-shadow: none !important;}"
+      ],
       "settings": {
         "product_limit": 16,
         "columns_desktop": "4",
