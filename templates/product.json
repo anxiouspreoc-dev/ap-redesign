@@ -200,7 +200,9 @@
           ]
         }
       },
-      "custom_css": [],
+      "custom_css": [
+        "klarna-placement::part(osm-badge) {height: 20px; width: auto;}"
+      ],
       "settings": {
         "media_style": "thumbnails",
         "mobile_max_width": "100%",
