@@ -143,7 +143,13 @@
           (min-width: 64em) min(calc(100vw / {{ section.settings.columns_desktop }}), calc(1400px / {{ section.settings.columns_desktop }})), min(calc(100vw / {{ section.settings.columns_mobile }}), calc(1400px / {{ section.settings.columns_mobile }}))
         {%- endif -%}
       {%- endcapture -%}
-      <div class="card__media-wrapper" style="--image-ratio: {{ image_ratio }};">
+<div class="card__media-wrapper" style="--image-ratio: {{ image_ratio }};">
+        <div
+          class="gw-add-to-wishlist-product-card-placeholder"
+          data-gw-product-id="{{ product.id }}"
+          data-gw-variant-id="{{ product.selected_or_first_available_variant.id }}"
+          style="display: block"
+        ></div>
         {%- assign card_image_alt = product.featured_media.alt | default: product.title | default: shop.name -%}
         {{
           product.featured_media
