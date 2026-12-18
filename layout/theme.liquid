@@ -36,18 +36,15 @@
       <script>window.location.replace('/products/the-digital-gift-card');</script>
       <meta http-equiv="refresh" content="0; url=/products/the-digital-gift-card">
     {%- endif -%}
-    {%- comment -%} Gift card link in a market that does not sell it: local-currency card URLs go to the euro card; a euro card URL goes to the GBP card where only that is sold {%- endcomment -%}
-    {%- if request.page_type == '404' and request.path contains '/products/the-digital-gift-card' -%}
-      {%- if request.path == '/products/the-digital-gift-card-gbp' or request.path == '/products/the-digital-gift-card-usd' -%}
-        <script>window.location.replace('/products/the-digital-gift-card');</script>
-        <meta http-equiv="refresh" content="0; url=/products/the-digital-gift-card">
-      {%- else -%}
-        {%- assign gbp_gift_card = all_products['the-digital-gift-card-gbp'] -%}
-        {%- if gbp_gift_card != blank and gbp_gift_card.available -%}
-          <script>window.location.replace({{ gbp_gift_card.url | json }});</script>
-          <meta http-equiv="refresh" content="0; url={{ gbp_gift_card.url }}">
-        {%- endif -%}
-      {%- endif -%}
+    {%- comment -%} Gift card link in a market that does not sell it: GBP/USD card URLs go to the euro card {%- endcomment -%}
+    {%- if template.name == '404' -%}
+      <script>
+        (function () {
+          if (/\/products\/the-digital-gift-card-(gbp|usd)\/?$/.test(window.location.pathname)) {
+            window.location.replace('/products/the-digital-gift-card');
+          }
+        })();
+      </script>
     {%- endif -%}
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
