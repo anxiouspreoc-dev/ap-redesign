@@ -1,7 +1,15 @@
 {% assign product = section.settings.product %}
 {%- comment -%} Gift card: where the euro card isn't sold (UK), use the GBP card {%- endcomment -%}
 {%- if template.suffix == 'christmas-gift-guide' -%}
-  {%- if product == blank or localization.country.iso_code == 'GB' -%}
+  {%- if localization.country.iso_code == 'GB' -%}
+    {%- assign product = all_products['the-digital-gift-card-gbp'] -%}
+  {%- elsif localization.country.iso_code == 'US' -%}
+    {%- assign us_gift_card = all_products['the-digital-gift-card-usd'] -%}
+    {%- if us_gift_card != blank and us_gift_card.available -%}
+      {%- assign product = us_gift_card -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- if product == blank -%}
     {%- assign product = all_products['the-digital-gift-card-gbp'] -%}
   {%- endif -%}
 {%- endif -%}

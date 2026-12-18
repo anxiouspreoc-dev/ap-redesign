@@ -1,6 +1,14 @@
 {%- liquid
   assign upsell_product = block.settings.product
-  if upsell_product == blank or localization.country.iso_code == 'GB'
+  if localization.country.iso_code == 'GB'
+    assign upsell_product = all_products['the-digital-gift-card-gbp']
+  elsif localization.country.iso_code == 'US'
+    assign us_gift_card = all_products['the-digital-gift-card-usd']
+    if us_gift_card != blank and us_gift_card.available
+      assign upsell_product = us_gift_card
+    endif
+  endif
+  if upsell_product == blank
     assign upsell_product = all_products['the-digital-gift-card-gbp']
   endif
 -%}

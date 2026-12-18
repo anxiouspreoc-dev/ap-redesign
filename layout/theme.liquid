@@ -9,13 +9,30 @@
 <!doctype html>
 <html lang="{{ request.locale.iso_code }}" class="" style="--transparent-header-height: 0px; --announcement-bar-height: 0px; --header-height: 4rem; overflow-x: hidden !important;"  {% if rtl %}dir="rtl"{% endif %}>
   <head>
-    {%- comment -%} UK visitors: euro gift card page goes to the GBP gift card {%- endcomment -%}
-    {%- if request.page_type == 'product' and product.handle == 'the-digital-gift-card' and localization.country.iso_code == 'GB' -%}
-      <script>window.location.replace('/products/the-digital-gift-card-gbp');</script>
-      <meta http-equiv="refresh" content="0; url=/products/the-digital-gift-card-gbp">
+    {%- comment -%}
+      Gift cards are sold in local currency: UK visitors get the GBP card, US visitors get the USD card (once it is Active).
+      Euro card page in those markets goes to the local card; a local card page elsewhere goes to the euro card.
+    {%- endcomment -%}
+    {%- liquid
+      assign local_gift_card = nil
+      if localization.country.iso_code == 'GB'
+        assign local_gift_card = all_products['the-digital-gift-card-gbp']
+      elsif localization.country.iso_code == 'US'
+        assign local_gift_card = all_products['the-digital-gift-card-usd']
+      endif
+      if local_gift_card != blank and local_gift_card.available == false
+        assign local_gift_card = nil
+      endif
+    -%}
+    {%- if request.page_type == 'product' and product.handle == 'the-digital-gift-card' and local_gift_card != blank -%}
+      <script>window.location.replace({{ local_gift_card.url | json }});</script>
+      <meta http-equiv="refresh" content="0; url={{ local_gift_card.url }}">
     {%- endif -%}
-    {%- comment -%} GBP gift card is UK only: other countries go to the euro gift card {%- endcomment -%}
     {%- if request.page_type == 'product' and product.handle == 'the-digital-gift-card-gbp' and localization.country.iso_code != 'GB' -%}
+      <script>window.location.replace('/products/the-digital-gift-card');</script>
+      <meta http-equiv="refresh" content="0; url=/products/the-digital-gift-card">
+    {%- endif -%}
+    {%- if request.page_type == 'product' and product.handle == 'the-digital-gift-card-usd' and localization.country.iso_code != 'US' -%}
       <script>window.location.replace('/products/the-digital-gift-card');</script>
       <meta http-equiv="refresh" content="0; url=/products/the-digital-gift-card">
     {%- endif -%}

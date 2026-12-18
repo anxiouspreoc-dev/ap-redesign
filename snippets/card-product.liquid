@@ -27,13 +27,20 @@
       endunless
     endif
     comment
-      GBP gift card is for UK visitors only; everyone else sees the euro card
+      Gift cards are local currency: GBP card for UK visitors, USD card for US visitors (once Active), euro card elsewhere
     endcomment
     if product.handle == 'the-digital-gift-card-gbp' and localization.country.iso_code != 'GB'
       assign preorder_hidden = true
     endif
-    if product.handle == 'the-digital-gift-card' and localization.country.iso_code == 'GB'
+    if product.handle == 'the-digital-gift-card-usd' and localization.country.iso_code != 'US'
       assign preorder_hidden = true
+    endif
+    if product.handle == 'the-digital-gift-card'
+      if localization.country.iso_code == 'GB'
+        assign preorder_hidden = true
+      elsif localization.country.iso_code == 'US' and all_products['the-digital-gift-card-usd'].available
+        assign preorder_hidden = true
+      endif
     endif
   -%}
   {%- unless preorder_hidden -%}
