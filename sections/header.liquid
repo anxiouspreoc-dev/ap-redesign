@@ -268,10 +268,6 @@
   </nav>
 {%- endcapture -%}
 
-<li>
-   <div class="gw-wl-header-icon-placeholder"></div>
-</li>
-
 {%- capture search_link -%}
   {%- if section.settings.enable_search -%}
     <li class="header__secondary-list-item">
@@ -461,6 +457,9 @@
             {{ search_link }}
             {{ account_link }}
           {%- else -%}
+            <li>
+              <div class="gw-wl-header-icon-placeholder"></div>
+            </li>
             {{ account_link }}
             {{ search_link }}
             <li class="header__secondary-list-item">
