@@ -241,8 +241,8 @@
         "image_banner_wQAPqE": {
           "type": "_image-banner",
           "settings": {
-            "image": "shopify://shop_images/Home_Page_Desktop_Option_2.jpg",
-            "mobile_image": "shopify://shop_images/Home_Page_Mobile_Banner_Zipped_Mid.jpg",
+            "image": "shopify://shop_images/AP-SALE-BANNER-Desktop-1920x1008px.jpg",
+            "mobile_image": "shopify://shop_images/AP-SALE-BANNER-Mobile-1080x1552px.jpg",
             "height": "medium",
             "mobile_height": "large",
             "stack": "none",
