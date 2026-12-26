@@ -128,18 +128,18 @@
           "type": "_image-banner",
           "settings": {
             "image": "shopify://shop_images/AP-SALE-BANNER-Desktop-1920x1008px.jpg",
-            "mobile_image": "shopify://shop_images/AP_mobile_banner_4x5_65273505-7f50-4077-bb3d-cff6d03b34e1.webp",
+            "mobile_image": "shopify://shop_images/AP-SALE-BANNER-Mobile-1080x1552px.jpg",
             "height": "medium",
             "mobile_height": "large",
             "stack": "none",
             "spacing": "0px",
-            "media_content_padding": "var(--space-l)",
+            "media_content_padding": "var(--space-xs)",
             "text_color": "",
             "container_width": "xxs",
             "horizontal_alignment": "right",
             "vertical_alignment": "bottom",
             "enable_banner_click": false,
-            "enhance_text_readability": true,
+            "enhance_text_readability": false,
             "enable_overlay": false,
             "overlay": "linear-gradient(180deg, rgba(0, 0, 0, 0.5), rgba(255, 255, 255, 0) 100%)",
             "color_scheme": "scheme-b24726de-3ead-4723-beaa-1fb283066b3f",
@@ -210,7 +210,8 @@
         "image_banner_w36JiD"
       ],
       "custom_css": [
-        "@media (max-width: 47.99em) {.media-banner__content-inner {max-inline-size: 46%; }}"
+        "@media (max-width: 47.99em) {.media-banner__content-inner {max-inline-size: 46%; }}",
+        "@media (max-width: 47.99em) {.media-banner__content {align-items: flex-start; justify-content: flex-start; text-align: start; } .media-banner__content-inner {justify-content: flex-start; text-align: start; }}"
       ],
       "name": "Split card 2nd (for switching)",
       "settings": {
